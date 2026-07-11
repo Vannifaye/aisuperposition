@@ -1,0 +1,6 @@
+{
+  "name": "AI Super Position",
+  "description": "An interactive breathing and relaxation companion, featuring customizable meditation goals, ambient sound synthesis, and real-time guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
